@@ -257,19 +257,25 @@ h1, h2, h3, h4 { text-wrap: pretty; }
 .band-hd h2 { font: 800 18px/1 'Archivo', system-ui, sans-serif; letter-spacing: -.01em; color: var(--ink); }
 .band-hd a { font: 600 11px/1 'Archivo', system-ui, sans-serif; color: var(--accent); }
 .band-hd a:hover { color: var(--accent-ink); }
-.band-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
+.band-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px 22px; }
 .bandcard { display: flex; flex-direction: column; gap: 10px; cursor: pointer; }
 .bandcard-photo { height: 132px; background: var(--ph); overflow: hidden; }
 .bandcard-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .bandcard-kicker { font: 600 10px/1 'Archivo', system-ui, sans-serif; letter-spacing: .1em; color: var(--accent); text-transform: uppercase; }
 .bandcard h4 { margin: 0; font: 700 17px/1.2 'Archivo', system-ui, sans-serif; letter-spacing: -.015em; color: var(--ink); }
+.bandcard:hover h4 { color: var(--accent); }
 
 /* ─── INTERNACIONAL AL PIE ─── */
 .intlfoot { max-width: 1040px; margin: 0 auto; border-top: 2px solid var(--ink); padding: 20px 24px 26px; }
 .intlfoot-hd { font: 700 10px/1 'Archivo', system-ui, sans-serif; letter-spacing: .14em; color: var(--ink-4); margin-bottom: 12px; text-transform: uppercase; }
-.intlfoot-list { display: flex; flex-direction: column; gap: 10px; }
-.intlfoot-item { display: flex; gap: 12px; font: 600 14px/1.3 'Archivo', system-ui, sans-serif; color: var(--ink); }
-.intlfoot-num { color: #bab6b6; flex-shrink: 0; }
+.intlfoot-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px 28px; }
+.intlfoot-item { display: flex; gap: 14px; align-items: flex-start; cursor: pointer; padding-top: 14px; border-top: 1px solid var(--rule); }
+.intl-thumb { width: 96px; height: 68px; flex-shrink: 0; background: var(--ph); overflow: hidden; }
+.intl-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.intl-body { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.intl-kicker { font: 600 10px/1 'Archivo', system-ui, sans-serif; letter-spacing: .1em; color: var(--accent); text-transform: uppercase; }
+.intlfoot-item h4 { margin: 0; font: 700 15px/1.25 'Archivo', system-ui, sans-serif; letter-spacing: -.01em; color: var(--ink); }
+.intlfoot-item:hover h4 { color: var(--accent); }
 
 /* ─── MAIN WRAP (resto de secciones — Voces·X) ─── */
 .main-wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
@@ -316,6 +322,7 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
 }
 @media (max-width: 700px) {
   .band-grid { grid-template-columns: 1fr; }
+  .intlfoot-list { grid-template-columns: 1fr; }
   .masthead-desc { display: none; }
 }
 @media (max-width: 560px) {
@@ -428,18 +435,16 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
   </span>
   <div class="ticker-track">
                                 <!-- AUTO:TICKER:START -->
-    <span class="ti"><span class="ti-sep">●</span> <strong>CUBA</strong> La ONU cerró su sesión de emergencia sin resolución y pidió evitar una escalada con EEUU</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>MEDANITO</strong> El 9 de marzo se abren las ofertas de la tercera licitación</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>ANSES</strong> La Pampa cobrará en un solo pago los $53 mil millones de la deuda</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>MAR-A-LAGO</strong> Milei llegó a EEUU para la cena del Escudo de las Américas con Trump</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>CGT</strong> Pettovello recibió a la cúpula cegetista; habrá mesa de diálogo</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>ADORNI</strong> Inhibición de bienes y prohibición de salir del país</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>CUBA</strong> La ONU cerró su sesión de emergencia sin resolución y pidió evitar una escalada con EEUU</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>MEDANITO</strong> El 9 de marzo se abren las ofertas de la tercera licitación</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>ANSES</strong> La Pampa cobrará en un solo pago los $53 mil millones de la deuda</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>MAR-A-LAGO</strong> Milei llegó a EEUU para la cena del Escudo de las Américas con Trump</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>CGT</strong> Pettovello recibió a la cúpula cegetista; habrá mesa de diálogo</span>
-    <span class="ti"><span class="ti-sep">●</span> <strong>ADORNI</strong> Inhibición de bienes y prohibición de salir del país</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>CUBA</strong> Trump: “Todas las opciones están abiertas”; Díaz-Canel ofrece diálogo</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>MEDANITO</strong> Promulgaron las leyes de transición y del pago de la deuda de la ANSES</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>2027</strong> El PRO se suma al frente opositor; Mac Allister descarta la interna</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>MILEI</strong> “Vamos a ganar sin plan platita”; acusó de golpista a Villarruel sin nombrarla</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>EL NIÑO</strong> Rosario podría llegar al nivel de evacuación entre el 3 y el 9 de enero</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>CUBA</strong> Trump: “Todas las opciones están abiertas”; Díaz-Canel ofrece diálogo</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>MEDANITO</strong> Promulgaron las leyes de transición y del pago de la deuda de la ANSES</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>2027</strong> El PRO se suma al frente opositor; Mac Allister descarta la interna</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>MILEI</strong> “Vamos a ganar sin plan platita”; acusó de golpista a Villarruel sin nombrarla</span>
+    <span class="ti"><span class="ti-sep">●</span> <strong>EL NIÑO</strong> Rosario podría llegar al nivel de evacuación entre el 3 y el 9 de enero</span>
     <!-- AUTO:TICKER:END -->
   </div>
   <div class="ticker-fade ticker-fade-r"></div>
@@ -451,10 +456,10 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
 <!-- AUTO:HERO:START -->
   <div class="hero-panel opening">
     <div class="opening-kicker">Internacional · Cuba y Estados Unidos</div>
-    <div class="opening-photo"><img src="https://media.ambito.com/p/73a52283964757f273a565c3221fae92/adjuntos/239/imagenes/042/658/0042658373/993x559/smart/reunion-consejo-seguridad-onu.jpg" alt="EEUU bombardeó Cuba: la ONU cerró su sesión de emergencia sin resolución y pidió evitar una escalada" loading="lazy" /></div>
-    <h1 class="hero-panel-title">EEUU bombardeó Cuba: la ONU cerró su sesión de emergencia sin resolución y pidió evitar una escalada</h1>
-    <p>El Consejo de Seguridad cerró su reunión de emergencia sin resolución. Cuba rompió relaciones con Washington y Trump amenazó con un ataque “mucho más poderoso” si la isla responde.</p>
-    <span class="ts">29 dic 2026 · LLANO·</span>
+    <div class="opening-photo"><img src="https://media.ambito.com/p/44acd98869b15d14b6c5b2c96d674172/adjuntos/239/imagenes/043/858/0043858290/donald-trump.jpeg" alt="Trump no descarta más ataques a Cuba: “Todas las opciones están abiertas”" loading="lazy" onerror="this.remove()" /></div>
+    <h1 class="hero-panel-title">Trump no descarta más ataques a Cuba: “Todas las opciones están abiertas”</h1>
+    <p>Trump dijo en Mar-a-Lago que espera que los Castro “se acabarán yendo”. Díaz-Canel propuso dialogar sin condiciones y un informe de inteligencia de EEUU no halló una amenaza inminente.</p>
+    <span class="ts">1 ene 2027 · LLANO·</span>
   </div>
 <!-- AUTO:HERO:END -->
 
@@ -464,23 +469,23 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
 <!-- AUTO:HERO-SIDE:START -->
       <article class="ult">
         <div class="ult-kicker">Hidrocarburos</div>
-        <h3>El Medanito: aprobaron una transición que podría ser de un año</h3>
-        <span class="ts">28 dic 2026</span>
-      </article>
-      <article class="ult">
-        <div class="ult-kicker">Cuba · Argentina</div>
-        <h3>Argentina defendió en la ONU la operación de Trump en Cuba y recordó el apoyo castrista a Montoneros y ERP</h3>
-        <span class="ts">29 dic 2026</span>
-      </article>
-      <article class="ult">
-        <div class="ult-kicker">Vicepresidencia</div>
-        <h3>Victoria Villarruel no adelantó si será candidata en 2027, pero advirtió: “No sé si Milei puede reelegir”</h3>
-        <span class="ts">28 dic 2026</span>
+        <h3>El Medanito y acreencias con Nación: el Poder Ejecutivo promulgó las leyes</h3>
+        <span class="ts">30 dic 2026</span>
       </article>
       <article class="ult">
         <div class="ult-kicker">Peronismo</div>
-        <h3>El PJ pospuso su tercera cumbre para 2027: el optimismo de las encuestas que se eclipsa por el desorden interno</h3>
-        <span class="ts">29 dic 2026</span>
+        <h3>Ovejero: “No hay dueño del peronismo en Santa Rosa” y “no hay que tener miedo a la interna”</h3>
+        <span class="ts">30 dic 2026</span>
+      </article>
+      <article class="ult">
+        <div class="ult-kicker">Toay</div>
+        <h3>Chakra Raíz: el fallo que deja margen para una salida negociada</h3>
+        <span class="ts">1 ene 2027</span>
+      </article>
+      <article class="ult">
+        <div class="ult-kicker">Brasil</div>
+        <h3>Kicillof viajará a la asunción de Lula antes de definir su candidatura</h3>
+        <span class="ts">31 dic 2026</span>
       </article>
 <!-- AUTO:HERO-SIDE:END -->
     </div>
@@ -488,9 +493,9 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
 <!-- AUTO:DATOS:START -->
     <div class="datoday">
       <div class="datoday-hd">Dato del día</div>
-      <div class="datoday-num">53.000</div>
-      <p>Son los millones de pesos que La Pampa cobrará en un solo pago por la deuda de la ANSES, en lugar de las diez cuotas mensuales pactadas, tras el acuerdo entre Ziliotto y Santilli.</p>
-      <cite>LLANO· · 28 dic 2026</cite>
+      <div class="datoday-num">774</div>
+      <p>Son los pampeanos que recibieron su casa este año, según la titular del IPAV, Erica Riboyra, en la entrega de seis viviendas y tres créditos en Telén.</p>
+      <cite>LLANO· · 1 ene 2027</cite>
     </div>
 <!-- AUTO:DATOS:END -->
   </div>
@@ -506,19 +511,34 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
 <!-- AUTO:SEC01-LIST:START -->
   <div class="band-grid fade-in">
     <div class="bandcard">
-      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/29/alta/2165332.jpg" alt="El Medanito: el 9 de marzo se abren las ofertas de la tercera licitación" loading="lazy" /></div>
-      <div class="bandcard-kicker">Hidrocarburos</div>
-      <h4>El Medanito: el 9 de marzo se abren las ofertas de la tercera licitación</h4>
+      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165490.jpg" alt="Marita Mac Allister dice que el PRO se sumará al frente y le marca la cancha a Ravier" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Elecciones 2027</div>
+      <h4>Marita Mac Allister dice que el PRO se sumará al frente y le marca la cancha a Ravier</h4>
     </div>
     <div class="bandcard">
-      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/28/alta/2165260.jpg" alt="Ziliotto y Santilli acordaron que La Pampa cobre en un solo pago la deuda de ANSES" loading="lazy" /></div>
-      <div class="bandcard-kicker">Finanzas</div>
-      <h4>Ziliotto y Santilli acordaron que La Pampa cobre en un solo pago la deuda de ANSES</h4>
+      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165479.jpg" alt="Revés judicial para Di Nápoli por negarle el ingreso a la hija de un empleado municipal" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Justicia</div>
+      <h4>Revés judicial para Di Nápoli por negarle el ingreso a la hija de un empleado municipal</h4>
     </div>
     <div class="bandcard">
-      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/29/alta/2165330.jpg" alt="Desplazaron a Sosa de la comisión de Medanito: se fue pegándole al PRO y a Monsalve" loading="lazy" /></div>
-      <div class="bandcard-kicker">Legislatura</div>
-      <h4>Desplazaron a Sosa de la comisión de Medanito: se fue pegándole al PRO y a Monsalve</h4>
+      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165489.jpg" alt="La Defensoría del Pueblo pidió aclaraciones por la poda en la Reserva Los Caldenes" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Ambiente</div>
+      <h4>La Defensoría del Pueblo pidió aclaraciones por la poda en la Reserva Los Caldenes</h4>
+    </div>
+    <div class="bandcard">
+      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165512.jpg" alt="Entregaron seis viviendas y tres créditos “Llegar a Casa” en Telén" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Vivienda</div>
+      <h4>Entregaron seis viviendas y tres créditos “Llegar a Casa” en Telén</h4>
+    </div>
+    <div class="bandcard">
+      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/31/alta/2165463.jpg" alt="Salud pública: Kohan destacó las obras, nuevas residencias y el avance de la telemedicina" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Salud</div>
+      <h4>Salud pública: Kohan destacó las obras, nuevas residencias y el avance de la telemedicina</h4>
+    </div>
+    <div class="bandcard">
+      <div class="bandcard-photo"><img src="https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/31/alta/2165458.jpg" alt="La Pampa, entre las provincias que menos Ingresos Brutos cobran al comercio" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Economía</div>
+      <h4>La Pampa, entre las provincias que menos Ingresos Brutos cobran al comercio</h4>
     </div>
   </div>
 <!-- AUTO:SEC01-LIST:END -->
@@ -533,19 +553,34 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
 <!-- AUTO:SEC03:START -->
   <div class="band-grid fade-in">
     <div class="bandcard">
-      <div class="bandcard-photo"><img src="img/noticias/pettovello-retrato-2024.png" alt="Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT" loading="lazy" /></div>
-      <div class="bandcard-kicker">Gremiales</div>
-      <h4>Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT</h4>
+      <div class="bandcard-photo"><img src="img/noticias/milei-retrato-oficial.png" alt="Milei: “Vamos a ganar la elección sin tener que hacer plan platita”" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Gobierno</div>
+      <h4>Milei: “Vamos a ganar la elección sin tener que hacer plan platita”</h4>
     </div>
     <div class="bandcard">
-      <div class="bandcard-photo"><img src="img/politicos/adorni.avif" alt="El juez López Biscayart dictó la inhibición general de bienes de Adorni y su mujer y les prohibió salir del país" loading="lazy" /></div>
-      <div class="bandcard-kicker">Justicia</div>
-      <h4>El juez López Biscayart dictó la inhibición general de bienes de Adorni y su mujer y les prohibió salir del país</h4>
+      <div class="bandcard-photo"><img src="img/noticias/villarruel-2025.jpg" alt="Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Vicepresidencia</div>
+      <h4>Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista</h4>
     </div>
     <div class="bandcard">
-      <div class="bandcard-photo"><img src="https://media.ambito.com/p/c2d02153487fd9608e5d8df5dbf8b7c9/adjuntos/239/imagenes/043/677/0043677592/milei-trump-.jpg" alt="Javier Milei llegó a EEUU para reunirse con Donald Trump en medio de la ofensiva contra Cuba" loading="lazy" /></div>
-      <div class="bandcard-kicker">Mar-a-Lago</div>
-      <h4>Javier Milei llegó a EEUU para reunirse con Donald Trump en medio de la ofensiva contra Cuba</h4>
+      <div class="bandcard-photo"></div>
+      <div class="bandcard-kicker">Mensaje de fin de año</div>
+      <h4>Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recuperación llegue de lleno a su casa”</h4>
+    </div>
+    <div class="bandcard">
+      <div class="bandcard-photo"><img src="https://i0.wp.com/elargentino.com.ar/wp-content/uploads/2026/12/axel-kicillof-en-la-legislatura-bonaerense-archivo-de-marzo-de-2025.jpg" alt="Kicillof vetó la rebaja a 16 años de aportes para jubilarse por el IPS" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Buenos Aires</div>
+      <h4>Kicillof vetó la rebaja a 16 años de aportes para jubilarse por el IPS</h4>
+    </div>
+    <div class="bandcard">
+      <div class="bandcard-photo"><img src="img/noticias/frigerio-gobernador.jpg" alt="Frigerio pidió un acuerdo nacional LLA-PRO y evitó opinar sobre si Bullrich debe ser la vice" loading="lazy" onerror="this.remove()" /></div>
+      <div class="bandcard-kicker">Alianzas</div>
+      <h4>Frigerio pidió un acuerdo nacional LLA-PRO y evitó opinar sobre si Bullrich debe ser la vice</h4>
+    </div>
+    <div class="bandcard">
+      <div class="bandcard-photo"></div>
+      <div class="bandcard-kicker">El Niño</div>
+      <h4>El Niño: por la creciente del Paraná, Rosario podría llegar al nivel de evacuación entre el 3 y el 9 de enero</h4>
     </div>
   </div>
 <!-- AUTO:SEC03:END -->
@@ -556,9 +591,12 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
   <div class="intlfoot-hd">Internacional</div>
 <!-- AUTO:SEC04:START -->
   <div class="intlfoot-list fade-in">
-    <div class="intlfoot-item"><span class="intlfoot-num">01</span><span>La Unión Europea pidió “máxima contención” tras la operación de EEUU contra Cuba: 26 de los 27 Estados firmaron el comunicado, sin condenar a Washington</span></div>
-    <div class="intlfoot-item"><span class="intlfoot-num">02</span><span>Cuba rompió relaciones diplomáticas con Estados Unidos, suspendió los vuelos de devolución de migrantes y pidió la salida del personal de la embajada</span></div>
-    <div class="intlfoot-item"><span class="intlfoot-num">03</span><span>Claudia Sheinbaum ofreció mediar entre Estados Unidos y Cuba, aunque aclaró que no hubo un pedido formal</span></div>
+    <div class="intlfoot-item"><div class="intl-thumb"></div><div class="intl-body"><div class="intl-kicker">Cuba</div><h4>Un informe de inteligencia de EEUU dice que Cuba depende de China y Rusia para sus drones, pero no halló una amenaza inminente</h4><span class="ts">1 ene 2027 · Infobae</span></div></div>
+    <div class="intlfoot-item"><div class="intl-thumb"></div><div class="intl-body"><div class="intl-kicker">Ucrania</div><h4>Terminó la tregua de Año Nuevo entre Rusia y Ucrania, con denuncias cruzadas de miles de violaciones</h4><span class="ts">1 ene 2027 · Infobae</span></div></div>
+    <div class="intlfoot-item"><div class="intl-thumb"></div><div class="intl-body"><div class="intl-kicker">Gaza</div><h4>Al menos 18 muertos en Gaza tras una nueva serie de ataques israelíes</h4><span class="ts">1 ene 2027 · Infobae</span></div></div>
+    <div class="intlfoot-item"><div class="intl-thumb"><img src="https://media.ambito.com/p/246e86c5adb3324f774709b243c4797f/adjuntos/239/imagenes/040/237/0040237265/bandera-china.jpg" alt="" loading="lazy" onerror="this.remove()" /></div><div class="intl-body"><div class="intl-kicker">Tecnología</div><h4>China propuso un proyecto para frenar los modelos de IA descontrolados</h4><span class="ts">1 ene 2027 · Ámbito Financiero</span></div></div>
+    <div class="intlfoot-item"><div class="intl-thumb"><img src="https://media.ambito.com/p/6375e635016cbe0e7b66832a5a5a0277/adjuntos/239/imagenes/042/676/0042676946/vladimir-putin-reutersjpg.jpg" alt="" loading="lazy" onerror="this.remove()" /></div><div class="intl-body"><div class="intl-kicker">Energía</div><h4>La Unión Europea prohibió las importaciones de gas natural licuado ruso</h4><span class="ts">1 ene 2027 · Ámbito Financiero</span></div></div>
+    <div class="intlfoot-item"><div class="intl-thumb"></div><div class="intl-body"><div class="intl-kicker">Venezuela</div><h4>La esposa de Germán Giuliani, preso en Venezuela: “No podemos esperar una tragedia”</h4><span class="ts">31 dic 2026 · Infobae</span></div></div>
   </div>
 <!-- AUTO:SEC04:END -->
 </div>
@@ -800,93 +838,189 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
   // ─── ARTICLE READER ───
                                                                                                                                                                                                                                                                                           // AUTO:ARTS:START
   const ARTS = {
-      cuba_eeuu_onu_sesion_sin_resolucion: {
-        cat:'Internacional · Mundo', fecha:'29 dic 2026', fuente:'Ámbito Financiero',
-        fuenteUrl:'https://www.ambito.com/mundo/la-onu-convoca-una-reunion-emergencia-el-bombardeo-eeuu-cuba-n6360478',
-        foto:'https://media.ambito.com/p/73a52283964757f273a565c3221fae92/adjuntos/239/imagenes/042/658/0042658373/993x559/smart/reunion-consejo-seguridad-onu.jpg',
-        titulo:`EEUU bombardeó Cuba: la ONU cerró su sesión de emergencia sin resolución y pidió evitar una escalada`,
-        bajada:`Rusia y China pidieron la reunión del Consejo de Seguridad. Guterres reclamó “máxima contención”; Trump amenazó con un ataque “mucho más poderoso” si Cuba responde.`,
-        cuerpo:`<p>El lunes 28 de diciembre, <strong>Estados Unidos atacó instalaciones en el puerto de La Habana</strong>. Según Ámbito, fue un ataque aéreo contra instalaciones militares y depósitos vinculados al desarrollo de drones. <strong>Donald Trump</strong> lo calificó de “ataque de precisión” para “eliminar su programa ofensivo de drones y misiles” y dijo a Fox News que se usaron <strong>32 bombas</strong>. El secretario de Guerra, <strong>Pete Hegseth</strong>, confirmó la participación de cazas F-35 dirigidos por el Comando Sur.</p><p>Las autoridades cubanas hablaron de cuatro aviones, <strong>un herido</strong> y daños materiales. En las notas consultadas no se reportan muertos. Según un reporte de CBS citado por Reuters, el ataque comenzó a las 3 de la madrugada hora cubana, dato que Reuters no pudo verificar.</p><p>La Habana respondió con la <strong>ruptura de relaciones diplomáticas</strong>, la suspensión de los vuelos de devolución de migrantes y la salida del personal de la embajada estadounidense. El presidente <strong>Miguel Díaz-Canel</strong> condenó la ofensiva y, según Infobae, habló de “genocidio”.</p><p>El martes 29 el <strong>Consejo de Seguridad de la ONU</strong> se reunió de emergencia, a pedido de Rusia y China con el respaldo de Cuba, y cerró su sesión sin aprobar ninguna resolución. El secretario general <strong>António Guterres</strong> pidió “máxima contención” y evitar nuevas acciones militares. El embajador estadounidense <strong>Mike Waltz</strong> defendió la operación (“No aceptaré sermones de un régimen que incumple el derecho internacional”) y acusó a Cuba de recibir ayuda de Irán, sin pruebas según Ámbito. El cubano <strong>Ernesto Soberón</strong> dijo que sus líderes están “listos para combatir hasta vencer o morir”. El chino <strong>Fu Cong</strong> exigió que EEUU “cese de inmediato sus operaciones militares” y el ruso <strong>Vasili Nebenzia</strong> acusó a Washington de tratar a América Latina como su “patio trasero”.</p><p>Trump advirtió que, si Cuba responde, “lanzaremos contra ellos un ataque mucho más poderoso y severo”. Fuentes de inteligencia estadounidenses citadas por Reuters dijeron no haber hallado pruebas de que Cuba pueda atacar territorio de EEUU con drones. El secretario de Estado <strong>Marco Rubio</strong> sostuvo que “la oportunidad existe, siempre y cuando haya una intención seria” de cambio político en la isla.</p><p>Siguen sin confirmarse de forma independiente las bajas, la lista exacta de objetivos y el horario del ataque.</p>`
+      cuba_trump_todas_las_opciones: {
+        cat:'Internacional · Mundo', fecha:'1 ene 2027', fuente:'Ámbito Financiero',
+        fuenteUrl:'https://www.ambito.com/mundo/todas-las-opciones-estan-abiertas-donald-trump-no-descarta-mas-ataques-cuba-y-espera-que-los-castro-abandonen-la-isla-n6361654',
+        foto:'https://media.ambito.com/p/44acd98869b15d14b6c5b2c96d674172/adjuntos/239/imagenes/043/858/0043858290/donald-trump.jpeg',
+        titulo:`Trump no descarta más ataques a Cuba: “Todas las opciones están abiertas”`,
+        bajada:`En la cena de fin de año en Mar-a-Lago dijo que espera que los Castro “se acabarán yendo”. Díaz-Canel ofreció un diálogo sin condiciones y un informe de inteligencia no halló una amenaza inminente.`,
+        cuerpo:`<p>El presidente <strong>Donald Trump</strong> habló de Cuba en la cena de fin de año en <strong>Mar-a-Lago</strong>. Cuando le preguntaron si Estados Unidos podría “liberar” la isla sin tropas en el terreno, respondió: “Todas las opciones están abiertas”. No aclaró si habrá una nueva operación después del bombardeo del 28 de diciembre y, sobre la familia Castro, dijo: “Se acabarán yendo”, según Ámbito.</p><p><strong>Raúl Castro</strong>, de 95 años, leyó un mensaje de Año Nuevo en la televisión estatal, el primero desde el bombardeo, sin referirse directamente al ataque. El presidente <strong>Miguel Díaz-Canel</strong> propuso un diálogo “respetuoso, serio y responsable”, sin condiciones previas y sin injerencia en asuntos internos, y pidió respeto al derecho internacional.</p><p>Un informe de inteligencia de cinco páginas, firmado por los jefes de los servicios estadounidenses y enviado al Congreso el jueves, se hizo público el viernes. Según Reuters, Cuba depende de China para sus drones y recurre a Rusia por componentes y formación, pero el documento <strong>no encontró indicios de una amenaza inminente</strong>. Los demócratas critican a Trump por la operación.</p><p>El contexto es el embargo petrolero que Estados Unidos impuso a la isla en enero de 2026, después de la captura de Nicolás Maduro, y la crisis económica cubana que agrava los cortes de energía.</p><p><em>Fuentes: Ámbito (1 de enero de 2027) e Infobae, con datos de Reuters.</em></p>`
       },
-      medanito_transicion_aprobada_22_votos: {
-        cat:'La Pampa · Política Pampeana', fecha:'28 dic 2026', fuente:'El Diario de La Pampa',
-        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85117/el-medanito--con-un-acuerdo-legislativo-diputados-busca-aprobar-la-transicion',
-        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/28/alta/2165243.jpg',
-        titulo:`El Medanito: aprobaron una transición que podría ser de un año`,
-        bajada:`Diputados aprobó con 22 votos una transición operativa de seis meses, prorrogable por otros seis, que deroga la Ley 3639.`,
-        cuerpo:`<p>La Cámara de Diputados, en sesión extraordinaria, aprobó por <strong>22 votos</strong> la transición operativa de <strong>El Medanito</strong>: seis meses, prorrogables por otros seis. La norma deroga la Ley 3639 y faculta a <strong>Pampetrol</strong> a operar el área o a elegir una firma privada por concurso, con un mínimo de cinco empresas.</p><p>El período del operador va desde el <strong>20 de febrero de 2027</strong> hasta el <strong>31 de agosto de 2027</strong>, o hasta la toma de posesión del adjudicatario, con un límite absoluto al 29 de febrero de 2028. Durante la transición se pagará una regalía del <strong>15%</strong>. Habrá informes mensuales, una Comisión Especial de Seguimiento y Control presidida por la bancada opositora con más representación, y se exigirá Libre Deuda Ambiental a las aspirantes.</p><p>Votaron a favor el FreJuPa y bloques como la UCR y el PRO-MID. <strong>Comunidad Organizada</strong> (Sandra Fonseca y Maximiliano Aliaga Souto) la rechazó y presentó un proyecto alternativo, con cifras propias: al menos 150 pozos inactivos sin tapar y un pasivo ambiental de más de 23 millones de dólares. Hablaron Daniel Lovera, Hipólito Altolaguirre y Gisela Cuadrado.</p>`
-      },
-      argentina_onu_cuba_tropepi: {
-        cat:'Nacional · Política Nacional', fecha:'29 dic 2026', fuente:'Infobae',
-        fuenteUrl:'https://www.infobae.com/politica/2026/12/29/argentina-defendio-en-la-onu-la-operacion-de-trump-en-cuba-y-recordo-el-apoyo-castrista-a-montoneros-y-erp/',
-        foto:'img/noticias/onu-consejo-seguridad.jpg',
-        titulo:`Argentina defendió en la ONU la operación de Trump en Cuba y recordó el apoyo castrista a Montoneros y ERP`,
-        bajada:`El embajador Francisco Tropepi habló en la reunión de emergencia del Consejo de Seguridad. La Cancillería ya había respaldado la ofensiva en un comunicado.`,
-        cuerpo:`<p>El embajador argentino ante la ONU, <strong>Francisco Tropepi</strong>, defendió en el Consejo de Seguridad la operación de Estados Unidos en Cuba. “Desde La Habana se promovió, entrenó, financió y respaldó a las organizaciones terroristas Montoneros y ERP”, afirmó, y agregó que “la Argentina tiene una causa propia y una herida abierta frente al castrismo”.</p><p>Sostuvo además que “una transición democrática debe proteger la vida, la libertad y la propiedad”. Según Infobae, la Cancillería de <strong>Pablo Quirno</strong>, en su comunicado, respaldó la avanzada de Washington sin referirse explícitamente a ella como un ataque.</p><p>El Comando Sur había atacado instalaciones militares y un astillero en el puerto de La Habana, y el embajador estadounidense Mike Waltz dijo que Trump lo ordenó “para proteger el territorio estadounidense”.</p><p><em>Foto: la sala del Consejo de Seguridad de la ONU, de archivo (16 de noviembre de 2023). Wikiweeki / Wikimedia Commons, CC BY 4.0.</em></p>`
-      },
-      villarruel_no_se_si_milei_puede_reelegir: {
-        cat:'Nacional · Política Nacional', fecha:'28 dic 2026', fuente:'Infobae',
-        fuenteUrl:'https://www.infobae.com/politica/2026/12/28/victoria-villarruel-no-adelanto-si-sera-candidata-en-2027-pero-advirtio-no-se-si-milei-puede-reelegir/',
-        foto:'img/noticias/villarruel-2025.jpg',
-        titulo:`Victoria Villarruel no adelantó si será candidata en 2027, pero advirtió: “No sé si Milei puede reelegir”`,
-        bajada:`En su primera entrevista en unos dos años y medio, la vicepresidenta dijo que no volverá a acompañar a Milei en la fórmula.`,
-        cuerpo:`<p>La vicepresidenta <strong>Victoria Villarruel</strong> reapareció en el streaming de Crónica, en el programa “Cara a Cara”, en su primera entrevista en unos dos años y medio. “No sé si puede reelegir. Es una preocupación que a mí no me aqueja, porque yo no voy a ser vicepresidente con él nuevamente”, dijo.</p><p>Sobre una eventual candidatura en 2027 afirmó: “No es momento de hablar de candidaturas, todavía falta”. Dijo que le preocupa “la politización de la Justicia”, que no cree “en las alianzas serviles” y que las políticas actuales “no tienden a la generación de empleo”.</p><p>Según Infobae, desde la mesa chica de Karina Milei respondieron luego que una candidatura de Villarruel “no está en el radar” y la acusaron de desleal.</p><p><em>Foto: Victoria Villarruel, abril de 2025. Senado de la Nación / Wikimedia Commons, dominio público.</em></p>`
-      },
-      pj_cumbre_2027_postergada: {
-        cat:'Nacional · Política Nacional', fecha:'29 dic 2026', fuente:'Infobae',
-        fuenteUrl:'https://www.infobae.com/politica/2026/12/29/el-pj-pospuso-su-tercera-cumbre-para-2027-el-optimismo-de-las-encuestas-que-se-eclipsa-por-el-desorden-interno/',
+      medanito_leyes_3668_3669_promulgadas: {
+        cat:'La Pampa · Política Pampeana', fecha:'30 dic 2026', fuente:'La Arena',
+        fuenteUrl:'https://www.laarena.com.ar/la-pampa/el-medanito-y-acreencias-con-nacion-el-poder-ejecutivo-promulgo-las-leyes-20261230195300',
         foto:'',
-        titulo:`El PJ pospuso su tercera cumbre para 2027: el optimismo de las encuestas que se eclipsa por el desorden interno`,
-        bajada:`No hay fecha ni temario: algunos dirigentes creen que sería en enero y otros que se diluye hasta febrero.`,
-        cuerpo:`<p>El Partido Justicialista postergó su tercera cumbre para 2027, aunque Infobae aclara que no es una decisión oficial: algunos dirigentes creen que sería en enero y otros que se diluye hasta febrero. “Calendario terminado. No hay chances de juntarse antes de fin de año”, resumió una fuente. Otra advirtió: “Hay mucha desconfianza entre Axel y los Kirchner. Es muy difícil avanzar”.</p><p>La nota cita una encuesta de <strong>Hugo Haime</strong>: 38,4% votaría al PJ y 34,1% al Gobierno; el rechazo a Milei es del 55% y el rechazo al peronismo, del 44,8%.</p><p>En el plano provincial, menciona un acuerdo en Chubut para que Juan Pablo Luque y Dante Bowen encabecen la fórmula y una alianza en Santa Fe entre Diego Giuliano y Germán Martínez.</p>`
+        titulo:`El Medanito y acreencias con Nación: el Poder Ejecutivo promulgó las leyes`,
+        bajada:`Las leyes 3668 y 3669 fijan la transición de Pampetrol hasta el 31 de agosto de 2027 y el cobro en un solo pago de los $53 mil millones de la ANSES.`,
+        cuerpo:`<p>El Poder Ejecutivo provincial promulgó, mediante los decretos 2457/2026 y 2458/2026, las leyes <strong>3668</strong> y <strong>3669</strong>, sancionadas el 28 de diciembre por la Cámara de Diputados en sesión extraordinaria.</p><p>La <strong>Ley 3668</strong> establece un régimen excepcional de transición operativa del área <strong>El Medanito</strong> a cargo de Pampetrol SAPEM, desde el 19 de febrero hasta el <strong>31 de agosto de 2027</strong>. El Ejecutivo puede prorrogarlo por única vez hasta seis meses. El régimen termina con la toma de posesión del adjudicatario de la licitación de la Ley 3667 o al vencer los plazos. Pampetrol debe garantizar la continuidad de la producción, preservar los empleos, promover proveedores pampeanos y mantener la alícuota del <strong>15%</strong> de regalías, y deberá convocar a un mínimo de cinco empresas para elegir al operador. Se ratifica la Comisión Especial de Seguimiento y Control en la Legislatura.</p><p>La <strong>Ley 3669</strong> habilita el cobro en un solo pago de los <strong>$53 mil millones</strong> del convenio previsional con la ANSES, que estaban pactados en diez cuotas mensuales. La operatoria se enmarca en el Régimen de Extinción de Obligaciones Recíprocas (Decreto nacional 969/2024).</p><p><em>Fuente: La Arena (30 de diciembre de 2026).</em></p>`
       },
-      medanito_cronograma_9_marzo: {
-        cat:'La Pampa · Política Pampeana', fecha:'29 dic 2026', fuente:'El Diario de La Pampa',
-        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85178/el-medanito--la-mesa-de-trabajo-definio-el-cronograma-de-licitacion',
-        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/29/alta/2165332.jpg',
-        titulo:`El Medanito: el 9 de marzo se abren las ofertas de la tercera licitación`,
-        bajada:`La Mesa de Trabajo fijó el cronograma: pliego desde el 8 de enero, dictamen el 5 de abril y firma del contrato prevista para el 14 de mayo.`,
-        cuerpo:`<p>La Mesa de Trabajo creada por la Ley 3667, que actúa como Comisión de Precalificación y Preadjudicación, se reunió el martes en Casa de Gobierno y definió el cronograma de la <strong>tercera licitación de El Medanito</strong>.</p><p>El pliego se publicará desde el <strong>8 de enero de 2027</strong>; las invitaciones saldrán el 11; el <em>data room</em> y las visitas arrancan el 15; las consultas se reciben hasta el 26 de febrero y la comisión responde hasta el 4 de marzo. Las ofertas se abren el <strong>martes 9 de marzo a las 12</strong>. El dictamen será el 5 de abril, la adjudicación por decreto el 15 de abril y la firma del contrato de concesión está prevista para el <strong>14 de mayo</strong>.</p><p>Integran la mesa funcionarios del Ejecutivo, la presidenta de Pampetrol, María de los Ángeles Roveda, representantes de la Legislatura y el intendente de 25 de Mayo, Leonel Monsalve. La diputada <strong>Noelia Sosa</strong> fue desplazada y la reemplaza Liliana Robledo, y el PRO se retiró de la mesa.</p>`
+      ovejero_no_hay_dueno_peronismo_santa_rosa: {
+        cat:'La Pampa · Política Pampeana', fecha:'30 dic 2026', fuente:'La Arena',
+        fuenteUrl:'https://www.laarena.com.ar/audio/ovejero-buscar-la-unidad-sin-miedo-a-la-interna-20261230112500',
+        foto:'',
+        titulo:`Ovejero: “No hay dueño del peronismo en Santa Rosa” y “no hay que tener miedo a la interna”`,
+        bajada:`El presidente del CLUB del PJ santarroseño habló de la unidad y de la interna rumbo a 2027, y cuestionó dichos de la intendenta de General Pico.`,
+        cuerpo:`<p><strong>Lucas Ovejero</strong>, presidente del Consejo Local de Unidades Básicas (CLUB) del PJ de Santa Rosa, habló con Radio Noticias después de un acto de cierre de año. Según La Arena, sus palabras pueden leerse como una crítica al intendente <strong>Luciano di Nápoli</strong>, aunque no lo nombró: “No hay dueño del peronismo en Santa Rosa”.</p><p>Criticó a la intendenta de General Pico, <strong>Fernanda Alonso</strong>, por decir que en la capital se “rosquea”: “Se rosquea siempre en política”. Afirmó: “Venimos ganando elecciones del 2017 a la fecha”, y sobre la interna: “Se hará una interna lo más sana posible para que nosotros podamos seguir gobernando. No hay que tener miedo ni a la interna”.</p><p><em>Fuente: La Arena (30 de diciembre de 2026). Nota de audio; las citas son las que publica el medio.</em></p>`
       },
-      ziliotto_santilli_anses_pago_unico: {
-        cat:'La Pampa · Política Pampeana', fecha:'28 dic 2026', fuente:'El Diario de La Pampa',
-        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85138/ziliotto-y-santilli-acordaron-que-la-pampa-cobre-en-un-solo-pago-la-deuda-de-anses',
-        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/28/alta/2165260.jpg',
-        titulo:`Ziliotto y Santilli acordaron que La Pampa cobre en un solo pago la deuda de ANSES`,
-        bajada:`Los $53 mil millones estaban pactados en diez cuotas mensuales; la Provincia aplicará el mismo mecanismo a municipios y comisiones de fomento.`,
-        cuerpo:`<p>El gobernador <strong>Sergio Ziliotto</strong> y el jefe de Gabinete <strong>Diego Santilli</strong> acordaron que La Pampa cobre en un único pago los <strong>$53 mil millones</strong> de la deuda de la ANSES, que estaban pactados en diez cuotas mensuales.</p><p>El esquema se enmarca en el Régimen de Extinción de Obligaciones Recíprocas (REOR), creado por el Decreto 969/24 y acordado el 13 de diciembre de 2024 con el ministro Luis Caputo. La Legislatura aprobó el mismo día el proyecto que autoriza la operatoria.</p><p>La Provincia aplicará el mismo mecanismo a los municipios y comisiones de fomento. Ziliotto dijo que los fondos se destinarán “a fortalecer el sistema previsional pampeano”, previa distribución según el Sistema de Coparticipación Municipal.</p>`
+      chakra_raiz_toay_desalojo_fallo: {
+        cat:'La Pampa · Política Pampeana', fecha:'1 ene 2027', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85271/chakra-raiz--el-fallo-que-deja-margen-para-una-salida-negociada',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165472.jpg',
+        titulo:`Chakra Raíz: el fallo que deja margen para una salida negociada`,
+        bajada:`La Cámara confirmó el plazo de restitución del predio de Toay, pero una camarista entendió que hay una prórroga implícita durante enero.`,
+        cuerpo:`<p>La Cámara de Apelaciones rechazó por unanimidad, en una sentencia del 11 de diciembre, la apelación de <strong>Anahí del Mar Montes Saavedra</strong>. Las juezas <strong>Laura Torres</strong> y <strong>Marina Álvarez</strong> confirmaron la resolución del juez civil Rubén Darío Capdeville, que fijó el 31 de diciembre como fecha límite para la restitución voluntaria del predio municipal en <strong>Toay</strong>.</p><p>Álvarez entendió que existe una “prórroga implícita” durante todo enero de 2027, y que el municipio solo podría pedir el desalojo forzoso a partir del 1 de febrero. La concejala del FreJuPa <strong>Valeria Ruggieri</strong> propone suspender el desalojo seis meses, prorrogables hasta un año, y crear una mesa interdisciplinaria.</p><p>La comunidad invocó la Ley 27.453 y su inscripción en el RENABAP, pero la Cámara sostuvo que esa inaplicabilidad estaba firme desde abril de 2020. La decisión sobre el desalojo queda en manos del intendente <strong>Ariel Rojas</strong>, y las camaristas ratificaron que los organismos deben elaborar una “propuesta concreta de reubicación habitacional”.</p><p><em>Fuente: El Diario de La Pampa (1 de enero de 2027).</em></p>`
       },
-      sosa_desplazada_medanito_pro_monsalve: {
-        cat:'La Pampa · Política Pampeana', fecha:'29 dic 2026', fuente:'El Diario de La Pampa',
-        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85177/la-diputada-sosa-le-pego-al-pro-y-a-monsalve',
-        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/29/alta/2165330.jpg',
-        titulo:`Desplazaron a Sosa de la comisión de Medanito: se fue pegándole al PRO y a Monsalve`,
-        bajada:`La diputada del FreJuPa fue reemplazada por Liliana Robledo en la Mesa del Petróleo y apuntó contra el PRO-MID y el intendente de 25 de Mayo.`,
-        cuerpo:`<p>La diputada <strong>Noelia Sosa</strong> (FreJuPa) habló tras ser reemplazada en la Mesa de Trabajo de El Medanito por <strong>Liliana Robledo</strong>. Sostuvo que el nuevo esquema de transición se aprobó con votos del FreJuPa y la UCR, y no con los del PRO-MID, bloque que representa al intendente de 25 de Mayo, <strong>Leonel Monsalve</strong>.</p><p>Dijo que la autorización vigente vencía el 19 de febrero de 2027 y que la presencia de otros actores “no tuvo incidencia” en la decisión. “Esto es transitorio, vamos a seguir trabajando para avanzar con una nueva licitación para una concesión de 25 años”, afirmó, y cerró: “25 de Mayo merece certezas y, por sobre todo, la verdad”.</p><p>Sosa había votado en contra del primer pliego y, en la segunda licitación, objetó la aptitud económico-financiera de Capex, que registraba 0,88 frente a un mínimo exigido de 1.</p>`
+      kicillof_lula_asuncion_brasilia: {
+        cat:'Nacional · Política Nacional', fecha:'31 dic 2026', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/',
+        foto:'',
+        titulo:`Kicillof viajará a la asunción de Lula antes de definir su candidatura`,
+        bajada:`El gobernador estará el 5 y 6 de enero en Brasilia. Massa confirmó su presencia hace tiempo y Máximo Kirchner también fue invitado.`,
+        cuerpo:`<p>El gobernador bonaerense <strong>Axel Kicillof</strong> viajará a Brasilia el 5 y 6 de enero. La asunción de <strong>Lula da Silva</strong> será el 5 en el Congreso Nacional y los gobernadores asumen al día siguiente. Según Infobae, Sergio Massa “confirmó su presencia hace tiempo” y Máximo Kirchner también fue invitado, aunque no confirmó asistencia.</p><p>Después del viaje, Kicillof tiene previstas una conferencia en Villa Gesell el 21 de enero, con la vicegobernadora Verónica Magario, y una posible visita al Festival de Folklore de Cosquín el 30 de enero. Todavía no formalizó su candidatura.</p><p><em>Fuente: Infobae (31 de diciembre de 2026).</em></p>`
       },
-      pettovello_cgt_mesa_dialogo: {
-        cat:'Nacional · Política Nacional', fecha:'29 dic 2026', fuente:'La Nación',
-        fuenteUrl:'https://www.lanacion.com.ar/politica/sandra-pettovello-recibe-por-primera-vez-en-tres-anos-a-la-cupula-de-la-cgt-nid29122026/',
-        foto:'img/noticias/pettovello-retrato-2024.png',
-        titulo:`Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT`,
-        bajada:`La reunión fue en la sede de Capital Humano; se empezó a armar una mesa de diálogo y habría un segundo encuentro en febrero.`,
-        cuerpo:`<p>La ministra de Capital Humano, <strong>Sandra Pettovello</strong>, recibió por primera vez en tres años de gestión a la cúpula de la <strong>CGT</strong> y a otros diez gremios, en la sede del ministerio. Asistieron, entre otros, Cristian Jerónimo, Jorge Sola, Octavio Argüello, Armando Cavalieri, Andrés Rodríguez y Sergio Sassia. No estuvo el secretario de Trabajo, Julio Cordero.</p><p>Los sindicatos reclamaron “paritarias sin techo”. Desde Capital Humano dijeron que el encuentro “fue el puntapié inicial para conformar una mesa de trabajo orientada a abordar y encontrar soluciones concretas”. La segunda reunión sería “a partir de febrero”.</p><p>El contexto es el paro de cuatro horas del 21 de diciembre y la liberación de $426.000 millones para las obras sociales sindicales.</p><p><em>Foto: retrato oficial de Sandra Pettovello, 2024. Gobierno argentino / Wikimedia Commons, CC BY 4.0.</em></p>`
+      mac_allister_pro_se_suma_al_frente: {
+        cat:'La Pampa · Política Pampeana', fecha:'1 ene 2027', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85282/marita-mac-allister-dice-que-el-pro-se-sumara-al-frente-y-le-marca-la-cancha-a-ravier',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165490.jpg',
+        titulo:`Marita Mac Allister dice que el PRO se sumará al frente y le marca la cancha a Ravier`,
+        bajada:`La candidata a gobernadora del PRO difundió un comunicado en las últimas horas de 2026 y descartó una interna: quiere encabezar la alianza.`,
+        cuerpo:`<p><strong>María Alejandra Mac Allister</strong>, candidata a gobernadora por el PRO, dijo que su partido se sumará al frente opositor, en un comunicado difundido en las últimas horas de 2026. No precisó si el acuerdo se formalizó ni si se firmaron documentos.</p><p>Acusó a la gestión peronista de estar “en piloto automático” y marcó la cancha al vocero presidencial <strong>Adrián Ravier</strong>, el candidato que quiere Milei: sostuvo que el resultado de un candidato se debe a la alianza y no solo a él. Sobre el mecanismo de selección fue tajante: “Nosotros ya hemos dicho que no vamos a interna”, y quiere “encabezar la alianza”.</p><p><em>Fuente: El Diario de La Pampa (1 de enero de 2027).</em></p>`
       },
-      adorni_inhibicion_bienes: {
-        cat:'Nacional · Política Nacional', fecha:'29 dic 2026', fuente:'La Nación',
-        fuenteUrl:'https://www.lanacion.com.ar/politica/el-juez-lopez-biscayart-dicto-la-inhibicion-general-de-bienes-de-adorni-y-su-mujer-y-les-prohibio-nid29122026/',
-        foto:'img/politicos/adorni.avif',
-        titulo:`El juez López Biscayart dictó la inhibición general de bienes de Adorni y su mujer y les prohibió salir del país`,
-        bajada:`El magistrado habilitó la feria judicial de enero para avanzar con la causa por evasión.`,
-        cuerpo:`<p>El juez en lo penal económico <strong>Javier López Biscayart</strong> dictó la inhibición general de bienes del exjefe de Gabinete <strong>Manuel Adorni</strong> y de su mujer, <strong>Bettina Angeletti</strong>, les prohibió salir del país y pidió a la DGI la determinación de oficio de los impuestos omitidos, en la causa por presunta evasión.</p><p>La DGI tiene 120 días y el monto evadido debe superar los 100 millones de pesos para configurar delito. El juez habilitó la feria judicial de enero para que el caso no se paralice. Es subrogante hasta el 29 de marzo y recibió la causa de Comodoro Py, donde el fiscal había considerado que no había pruebas de enriquecimiento ilícito. La fiscal actual, Gabriela Ruiz Morales, pidió las indagatorias.</p><p>La versión de Adorni, según la nota, es que tenía ahorros por 200.000 dólares e inversiones en bitcoins que, según él, ganaron otros 300.000 dólares.</p>`
+      reves_judicial_di_napoli_gilardini: {
+        cat:'La Pampa · Política Pampeana', fecha:'1 ene 2027', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85276/reves-judicial-para-di-napoli-por-negarle-el-ingreso-a-la-hija-de-un-empleado-municipal',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165479.jpg',
+        titulo:`Revés judicial para Di Nápoli por negarle el ingreso a la hija de un empleado municipal`,
+        bajada:`El STJ anuló la resolución 470/25 y le dio 60 días a la Municipalidad para dictar una nueva; no ordenó el nombramiento inmediato.`,
+        cuerpo:`<p>El Superior Tribunal de Justicia (Sala C, <strong>José Sappa</strong> y <strong>Fabricio Losi</strong>) dictó sentencia el 22 de diciembre y anuló una disposición de la Secretaría de Obras y Servicios Públicos y la resolución 470/25, firmada el 18 de junio de 2025 por el intendente <strong>Luciano Di Nápoli</strong>. Ambas habían negado a <strong>Yazmín Julieta Gilardini</strong> el ingreso a la planta permanente de la Municipalidad de Santa Rosa.</p><p>Gilardini es hija de Juan José Gilardini, empleado de planta permanente fallecido el 19 de septiembre de 2024. El municipio había alegado que tenía otro domicilio y que no acreditó dependencia económica; el tribunal respondió que ninguna de esas condiciones figura en la ley. Se basó en el artículo 31 de la Ley 643, que da prioridad al cónyuge o hijo, y calificó la exigencia de bancarización formal de “rigorismo excesivo”.</p><p>El STJ no ordenó el nombramiento inmediato: dio a la Municipalidad <strong>60 días</strong> desde la notificación para dictar una nueva resolución y le impuso las costas.</p><p><em>Fuente: El Diario de La Pampa (1 de enero de 2027).</em></p>`
       },
-      milei_llego_eeuu_escudo_americas: {
-        cat:'Nacional · Política Nacional', fecha:'29 dic 2026', fuente:'Ámbito Financiero',
-        fuenteUrl:'https://www.ambito.com/politica/javier-milei-llego-eeuu-reunirse-donald-trump-medio-la-ofensiva-contra-cuba-n6360516',
-        foto:'https://media.ambito.com/p/c2d02153487fd9608e5d8df5dbf8b7c9/adjuntos/239/imagenes/043/677/0043677592/milei-trump-.jpg',
-        titulo:`Javier Milei llegó a EEUU para reunirse con Donald Trump en medio de la ofensiva contra Cuba`,
-        bajada:`El Presidente participa de la cena de líderes del Escudo de las Américas en Mar-a-Lago.`,
-        cuerpo:`<p>El presidente <strong>Javier Milei</strong> llegó a Estados Unidos para la cena de líderes regionales del “Escudo de las Américas” en <strong>Mar-a-Lago</strong>, Palm Beach, Florida, con <strong>Donald Trump</strong>. Según Ámbito, la agenda prevé recepción a las 20 (hora argentina), foto de familia a las 20:30 y cena a las 20:45.</p><p>También confirmaron presencia Nasry Asfura (Honduras), José Raúl Mulino (Panamá) y Luis Abinader (República Dominicana). La Casa Rosada había pensado enviar al canciller Pablo Quirno, pero Milei decidió viajar. El Escudo de las Américas busca cooperación contra el narcotráfico y el crimen transnacional.</p><p>El 28 de diciembre la Cancillería emitió un comunicado en el que apoya “la libertad del pueblo cubano” y reitera la alerta de no viajar a la isla. Ámbito no informa que Milei haya hablado con Trump en la cena: solo anuncia la presencia de ambos.</p>`
+      defensoria_pueblo_los_caldenes_poda: {
+        cat:'La Pampa · Política Pampeana', fecha:'1 ene 2027', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85281/la-defensoria-del-pueblo-pidio-aclaraciones-por-la-poda-en-la-reserva-los-caldenes',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165489.jpg',
+        titulo:`La Defensoría del Pueblo pidió aclaraciones por la poda en la Reserva Los Caldenes`,
+        bajada:`Detectó una inconsistencia entre la zonificación del Plan de Poda y la del Plan de Gestión 2022-2028 y dio 15 días hábiles a la Municipalidad.`,
+        cuerpo:`<p>La Defensoría del Pueblo de la Nación pidió al intendente <strong>Luciano Di Nápoli</strong> información sobre la poda y el manejo de la Reserva Natural Urbana “Los Caldenes”, incluida en el sistema provincial de Áreas Protegidas.</p><p>El 11 de noviembre el municipio había respondido que las podas respondían a criterios sanitarios y de seguridad y que no se intervino la “Zona de Conservación Estricta”. La Defensoría halló una inconsistencia entre la zonificación del Plan de Poda (abril de 2026) y la del Plan de Gestión 2022-2028. Pidió saber si la zonificación fue aprobada o comunicada a la autoridad provincial, copia de las actuaciones y la cartografía del Plan de Poda, con un plazo de <strong>15 días hábiles</strong>.</p><p>La nota aclara que el documento no determina irregularidades ni impacto ambiental.</p><p><em>Fuente: El Diario de La Pampa (1 de enero de 2027).</em></p>`
+      },
+      telen_viviendas_llegar_a_casa_mayoral: {
+        cat:'La Pampa · Política Pampeana', fecha:'30 dic 2026', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85299/entregaron-seis-viviendas-y-tres-creditos-llegar-a-casa-en-telen',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2027/01/01/alta/2165512.jpg',
+        titulo:`Entregaron seis viviendas y tres créditos “Llegar a Casa” en Telén`,
+        bajada:`Mayoral anunció otras seis viviendas para 2027; el IPAV dice que 774 pampeanos recibieron su casa este año.`,
+        cuerpo:`<p>Seis familias de <strong>Telén</strong> recibieron las llaves de sus viviendas y tres beneficiarios firmaron créditos “Llegar a Casa” para el primer desembolso, en un acto encabezado por la vicegobernadora <strong>Alicia Mayoral</strong>, que anunció otras seis viviendas para 2027.</p><p>Acompañaron el diputado provincial Hernán Pérez Araujo, el secretario de Turismo y exintendente Saúl Echeveste y la intendenta Susana Bazán. La titular del IPAV, <strong>Erica Riboyra</strong>, dijo que “en Telén, en tan solo un año, entregamos 14 soluciones habitacionales” y que “774 pampeanos este año ya tienen sus casas”.</p><p><em>Fuentes: El Diario de La Pampa y La Arena (30 y 31 de diciembre de 2026).</em></p>`
+      },
+      kohan_balance_salud_publica_2026: {
+        cat:'La Pampa · Política Pampeana', fecha:'31 dic 2026', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85266/salud-publica--kohan-destaco-las-obras-nuevas-residencias-y-el-avance-de-la-telemedicina',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/31/alta/2165463.jpg',
+        titulo:`Salud pública: Kohan destacó las obras, nuevas residencias y el avance de la telemedicina`,
+        bajada:`El ministro hizo un balance de 2026: reemplazo de Remediar, nuevas residencias, obras en hospitales y centros de salud y los programas Cardio 365 y ACV 365.`,
+        cuerpo:`<p>El ministro de Salud, <strong>Mario Kohan</strong>, hizo un balance de gestión. La Provincia absorbió la entrega de medicamentos por ventanilla para sectores vulnerables tras el desmantelamiento del programa nacional Remediar, se sostuvieron las becas de residencias y se crearon residencias en Diagnóstico por Imágenes y Emergentología; por primera vez hay un residente en Anestesiología.</p><p>Entre las obras mencionó la consolidación del Hospital Comunitario del Barrio Federal (General Pico), ampliaciones en Intendente Alvear, Eduardo Castex y Trenel, centros de salud inaugurados en Mauricio Mayer y Rucanelo y otros en construcción en La Adela, Santa Isabel, Luan Toro, La Reforma y Casa de Piedra. Destacó el Centro Regional Radio Oncológico, con convenio con la CNEA, y el Centro de Rehabilitación Infantil, financiado con fondos provinciales tras el corte de la Agencia Nacional de Discapacidad.</p><p>En telemedicina, los programas Cardio 365 y ACV 365 incluyen compra de Tenecteplase y guardias de neurología con tomografía en red, y se instalaron antenas satelitales en 30 unidades de traslado. En salud mental, con la Ley de Emergencia, se incorporaron 30 profesionales.</p><p><em>Fuente: El Diario de La Pampa (31 de diciembre de 2026). Las cifras y logros son los que informó el ministro.</em></p>`
+      },
+      iaraf_ingresos_brutos_comercio_lapampa: {
+        cat:'La Pampa · Política Pampeana', fecha:'31 dic 2026', fuente:'El Diario de La Pampa',
+        fuenteUrl:'https://www.eldiariodelapampa.com.ar/la-pampa/85255/la-pampa-entre-las-provincias-que-menos-ingresos-brutos-cobran-al-comercio',
+        foto:'https://www.eldiariodelapampa.com.ar/img/publicaciones/2026/12/31/alta/2165458.jpg',
+        titulo:`La Pampa, entre las provincias que menos Ingresos Brutos cobran al comercio`,
+        bajada:`Según el IARAF, la alícuota efectiva promedio es de 3,19% para el comercio mayorista y 3,15% para el minorista, por debajo del promedio nacional.`,
+        cuerpo:`<p>Un estudio del IARAF con la Cámara Argentina de Comercio y Servicios (CAC) sobre las 23 provincias y la Ciudad de Buenos Aires, con datos de 2010 a 2026, ubica a La Pampa entre las jurisdicciones que menos Ingresos Brutos cobran al comercio.</p><p>La alícuota efectiva promedio es de <strong>3,19%</strong> para el comercio mayorista y <strong>3,15%</strong> para el minorista, frente a 3,92% y 3,83% del promedio nacional. Es la sexta jurisdicción con menor carga minorista, detrás de Formosa (2,40%), Santiago del Estero (2,70%), Corrientes (2,73%), San Luis (3,02%) y San Juan (3,06%).</p><p>Entre las vecinas, la carga minorista es de 4,19% en Buenos Aires, 4,38% en Córdoba, 5% en Río Negro y 3,50% en Mendoza. Entre 2010 y 2026 la alícuota pampeana creció cerca de 34% (mayorista) y 32% (minorista), contra 49,6% y 41,5% a nivel nacional. La provincia no adhirió al Consenso Fiscal de 2021. El estudio no incluye tasas municipales.</p><p><em>Fuente: El Diario de La Pampa (31 de diciembre de 2026), con datos del IARAF y la CAC.</em></p>`
+      },
+      milei_laca_stream_plan_platita: {
+        cat:'Nacional · Política Nacional', fecha:'1 ene 2027', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/politica/2027/01/01/milei-hablo-una-hora-en-un-streaming-de-ano-nuevo-elogio-a-pedro-rosenblat-y-aseguro-vamos-a-ganar-la-eleccion-sin-tener-que-hacer-plan-platita/',
+        foto:'img/noticias/milei-retrato-oficial.png',
+        titulo:`Milei: “Vamos a ganar la elección sin tener que hacer plan platita”`,
+        bajada:`En un streaming de Año Nuevo habló más de una hora desde Olivos y dijo que su espacio puede superar el 40% de los votos en octubre.`,
+        cuerpo:`<p>El presidente <strong>Javier Milei</strong> habló más de una hora desde la Quinta de Olivos en el “LacaStream”, conducido por el diputado Sergio Figliuolo. “Vamos a ganar la elección sin tener que hacer plan platita, sin tener que hacer populismo”, dijo, y afirmó que su espacio puede superar el 40% de los votos en octubre.</p><p>Habló de un “golpe de Estado” del kirchnerismo, con 40 leyes y siete intentos de juicio político, de la relación con Trump, de la reforma del BCRA y de las privatizaciones. Elogió al conductor Pedro Rosemblat. Dio cifras propias, que el medio no verifica: inflación “en torno al 30%” y crecimiento del 1 o 2%.</p><p><em>Fuente: Infobae (1 de enero de 2027).</em></p>`
+      },
+      milei_acusa_villarruel_golpista: {
+        cat:'Nacional · Política Nacional', fecha:'1 ene 2027', fuente:'La Nación',
+        fuenteUrl:'https://www.lanacion.com.ar/politica/sin-nombrarla-milei-volvio-a-acusar-a-victoria-villarruel-de-golpista-despues-del-mensaje-que-ella-nid01012027/',
+        foto:'img/noticias/villarruel-2025.jpg',
+        titulo:`Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista`,
+        bajada:`Dijo que “había una cómplice adentro de todo esto”. Fuentes de Casa Rosada confirmaron a La Nación que se refería a la vicepresidenta.`,
+        cuerpo:`<p>En el mismo streaming, Milei habló de un “intento de desestabilización” del kirchnerismo y dijo: “Había una cómplice adentro de todo esto, trabajando para ello activamente”. No dio el nombre, pero fuentes de Casa Rosada confirmaron a <strong>La Nación</strong> que se refería a la vicepresidenta <strong>Victoria Villarruel</strong>.</p><p>Villarruel había publicado el 31 de diciembre en X que pudo “escuchar de cerca la angustia de quienes enfrentan la incertidumbre laboral o el cierre de fuentes de producción”.</p><p><em>Fuente: La Nación (1 de enero de 2027). La atribución a Villarruel proviene de fuentes oficiales, no de una cita directa del Presidente.</em></p><p><em>Foto: Victoria Villarruel, abril de 2025. Senado de la Nación / Wikimedia Commons, dominio público.</em></p>`
+      },
+      milei_mensaje_fin_de_anio_rubicon: {
+        cat:'Nacional · Política Nacional', fecha:'31 dic 2026', fuente:'La Nación',
+        fuenteUrl:'https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/',
+        foto:'',
+        titulo:`Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recuperación llegue de lleno a su casa”`,
+        bajada:`Prometió menos inflación y recuperación de salarios y jubilaciones en 2027, y dijo que “es momento de cruzar el Rubicón”.`,
+        cuerpo:`<p>El presidente <strong>Javier Milei</strong> publicó en X, desde Olivos, un mensaje de fin de año en el que agradeció el “esfuerzo” de las familias y prometió que en 2027 habrá menos inflación y recuperación del poder adquisitivo de salarios y jubilaciones. “Si en octubre ratificamos el rumbo, 2028 puede ser histórico”, escribió, y cerró: “Es momento de cruzar el Rubicón”.</p><p>Citó datos propios que la nota no verifica: del déficit consolidado de 15 puntos del PBI a superávit financiero, una pobreza que pasó de 57% a cerca de 32% y una indigencia de 20% a 7%.</p><p><em>Fuente: La Nación (1 de enero de 2027).</em></p>`
+      },
+      kicillof_veto_ips_16_anos_aportes: {
+        cat:'Nacional · Política Nacional', fecha:'31 dic 2026', fuente:'El Argentino',
+        fuenteUrl:'https://elargentino.com.ar/politica/31/12/2026/kicillof-veto-la-rebaja-a-16-anos-de-aportes-para-jubilarse-por-el-ips/',
+        foto:'https://i0.wp.com/elargentino.com.ar/wp-content/uploads/2026/12/axel-kicillof-en-la-legislatura-bonaerense-archivo-de-marzo-de-2025.jpg',
+        titulo:`Kicillof vetó la rebaja a 16 años de aportes para jubilarse por el IPS`,
+        bajada:`Al promulgar el Presupuesto 2027 observó el artículo 82; para imponerlo, la Legislatura necesitaría dos tercios en ambas Cámaras.`,
+        cuerpo:`<p>El gobernador <strong>Axel Kicillof</strong> promulgó la Ley 15.761 (Presupuesto 2027) mediante el Decreto 2670, firmado el 30 de diciembre, y <strong>observó el artículo 82</strong>. Ese artículo modificaba el Decreto-Ley 9650/80 y bajaba de 22 a 16 años el mínimo de servicios con aportes para la jubilación ordinaria por el IPS. El régimen general mantiene 60 años de edad y 35 de servicios.</p><p>El veto argumenta falta de análisis técnico y de precisión sobre a quién alcanzaba la medida, y señala el déficit de la caja y las transferencias pendientes de la ANSES. Para imponer la rebaja, la Legislatura necesitaría insistir con dos tercios de los presentes en ambas Cámaras. La misma ley prorrogó la emergencia económica hasta el 31 de diciembre de 2027.</p><p><em>Fuente: El Argentino (31 de diciembre de 2026).</em></p>`
+      },
+      frigerio_acuerdo_lla_pro_vice: {
+        cat:'Nacional · Política Nacional', fecha:'31 dic 2026', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/politica/2027/01/01/rogelio-frigerio-abogo-por-un-acuerdo-nacional-lla-pro-y-planteo-que-milei-debe-tener-manos-libres-para-definir-su-vice/',
+        foto:'img/noticias/frigerio-gobernador.jpg',
+        titulo:`Frigerio pidió un acuerdo nacional LLA-PRO y evitó opinar sobre si Bullrich debe ser la vice`,
+        bajada:`El gobernador de Entre Ríos dijo que quienes acompañaron a Milei tienen la responsabilidad de construir una alternativa política en común.`,
+        cuerpo:`<p>El gobernador de Entre Ríos, <strong>Rogelio Frigerio</strong>, pidió en una entrevista con Infobae un acuerdo nacional entre La Libertad Avanza y el PRO: “Tenemos la responsabilidad de construir una alternativa política en común”.</p><p>Sobre la eventual candidatura de <strong>Patricia Bullrich</strong> a vicepresidenta dijo: “No me corresponde opinar públicamente sobre las candidaturas ni sobre la estrategia electoral del presidente”, y agregó que, si Milei le pidiera opinión, se la daría en privado. Sobre su reelección en Entre Ríos, dijo que decidirá tras hablarlo con su familia.</p><p><em>Fuente: Infobae. El título de Infobae habla de “manos libres” para definir el vice; esa frase no aparece en el cuerpo de la nota.</em></p><p><em>Foto: Rogelio Frigerio. Gobierno argentino / Wikimedia Commons, CC BY 4.0.</em></p>`
+      },
+      el_nino_parana_rosario_evacuacion: {
+        cat:'Nacional · Política Nacional', fecha:'1 ene 2027', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/politica/2027/01/01/el-nino-por-la-creciente-del-parana-rosario-podria-entrar-en-situacion-de-evacuacion-en-los-proximos-dias/',
+        foto:'',
+        titulo:`El Niño: por la creciente del Paraná, Rosario podría llegar al nivel de evacuación entre el 3 y el 9 de enero`,
+        bajada:`Hay 23.500 personas afectadas y 27 puntos costeros en evacuación; el Gobierno giró más de $25.000 millones en ATN.`,
+        cuerpo:`<p>El Instituto Nacional del Agua (INA) prevé que el tramo medio del <strong>Paraná</strong> continúe en ascenso. Hay “probabilidad de aproximación o excedencia del nivel de evacuación” en <strong>Rosario</strong>, con mayores chances entre el 3 y el 9 de enero. San Lorenzo, Rosario y Villa Constitución ya superaron el nivel de alerta.</p><p>Según la Agencia Federal de Emergencias, hay 23.500 personas afectadas: unas 14.000 en Formosa (estimación parcial), 3.763 en Corrientes, 3.238 en Chaco, 1.948 en Santa Fe, 507 en Entre Ríos y 10 en Misiones. La Prefectura contaba 27 puntos costeros en evacuación. La Jefatura de Gabinete giró más de <strong>$25.000 millones</strong> en Aportes del Tesoro Nacional en diciembre: $9.000 millones a Misiones, $4.500 millones a Corrientes y $4.000 millones a cada una de Formosa, Chaco y Santa Fe.</p><p><em>Fuente: Infobae (1 de enero de 2027).</em></p>`
+      },
+      cuba_informe_inteligencia_drones: {
+        cat:'Internacional · Mundo', fecha:'1 ene 2027', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/estados-unidos/2027/01/01/la-inteligencia-de-estados-unidos-aseguro-que-la-dictadura-cubana-depende-de-china-y-rusia-para-su-programa-de-drones/',
+        foto:'',
+        titulo:`Un informe de inteligencia de EEUU dice que Cuba depende de China y Rusia para sus drones, pero no halló una amenaza inminente`,
+        bajada:`Lo firman los jefes de inteligencia y llegó al Congreso el jueves; los autores reconocen que su capacidad para evaluar el programa es limitada.`,
+        cuerpo:`<p>Un informe de cinco páginas, firmado por los jefes de inteligencia de Estados Unidos (Jay Clayton, John Ratcliffe, Joshua Rudd y James Adams III, según CBS), llegó al Congreso el jueves y se hizo público el viernes. Según Reuters, Cuba depende mucho de <strong>China</strong> para sus drones y recurre a <strong>Rusia</strong> por componentes y formación, y tiene asociaciones con “nuestros adversarios, incluidos China, Rusia, Irán y Nicaragua”.</p><p>El documento <strong>no encontró indicios de una amenaza inminente</strong>. Cuba produce algunos drones desde 2022 y tiene un programa de entrenamiento de pilotos desde 2024; a inicios de 2026 pidió drones con urgencia, “potencialmente al menos en parte en respuesta a la captura” de Maduro. En diciembre se detectó una embarcación de superficie no tripulada y un sumergible en un astillero del noroeste de la isla. Los autores reconocen que su capacidad para evaluar el programa “es limitada”. Los demócratas critican a Trump por la operación del 28 de diciembre.</p><p><em>Fuente: Infobae (1 de enero de 2027), con datos de Reuters y CBS.</em></p>`
+      },
+      rusia_ucrania_termino_tregua_ano_nuevo: {
+        cat:'Internacional · Mundo', fecha:'1 ene 2027', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/america/mundo/2027/01/01/termino-la-tregua-de-ano-nuevo-entre-rusia-y-ucrania-entre-denuncias-cruzadas-de-miles-de-violaciones/',
+        foto:'',
+        titulo:`Terminó la tregua de Año Nuevo entre Rusia y Ucrania, con denuncias cruzadas de miles de violaciones`,
+        bajada:`El alto el fuego de 48 horas venció a la medianoche de Moscú; Kiev contó 5.726 violaciones y Moscú, 4.007.`,
+        cuerpo:`<p>El alto el fuego de 48 horas entre Rusia y Ucrania venció a la medianoche de Moscú, y en Kiev sonaron las sirenas. Según el Estado Mayor ucraniano, hubo <strong>5.726 violaciones rusas</strong> hasta las 06:00 GMT del viernes (4.681 ataques con drones, 990 bombardeos y 55 de infantería), con 6 civiles muertos y 15 heridos desde el inicio. El Ministerio de Defensa ruso acusó a Ucrania de <strong>4.007 violaciones</strong> y dijo que sus fuerzas cumplían “estrictamente” el cese. Reuters no pudo verificar las cifras de ninguna de las partes.</p><p>Es la segunda de tres pausas que Putin se comprometió a respetar ante Trump. La tercera sería el 6 y 7 de enero, por la Navidad ortodoxa, con mediación de Estados Unidos.</p><p><em>Fuente: Infobae (1 de enero de 2027), con datos de Reuters.</em></p>`
+      },
+      gaza_ataques_israelies_18_muertos: {
+        cat:'Internacional · Mundo', fecha:'1 ene 2027', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/america/mundo/2027/01/01/al-menos-18-muertos-en-gaza-tras-una-nueva-serie-de-ataques-israelies/',
+        foto:'',
+        titulo:`Al menos 18 muertos en Gaza tras una nueva serie de ataques israelíes`,
+        bajada:`La defensa civil elevó la cifra a 20; entre las víctimas hay dos niños. Israel dice que se están examinando los informes sobre daños a civiles.`,
+        cuerpo:`<p>Al menos 18 personas murieron el viernes en Gaza por ataques aéreos y disparos, según un funcionario de medios del gobierno de Hamas citado por AFP; la defensa civil elevó la cifra a 20. Entre los muertos hay dos niños. Siete integrantes de la familia Al Jalili murieron en un ataque contra una vivienda en Al-Tuffah, en Ciudad de Gaza, y al menos siete personas murieron en Deir al-Balah.</p><p>El ejército israelí dijo que eliminó a “más de cinco terroristas, incluido un francotirador” y que “se están examinando los informes sobre daños a civiles”. Desde que Gadi Eisenkot asumió, el 10 de diciembre, murieron 119 personas, según el Ministerio de Salud de Gaza, y desde la tregua de octubre de 2025 murieron más de 1.800, según un recuento de AFP.</p><p><em>Fuente: Infobae (1 de enero de 2027), con datos de AFP y Reuters.</em></p>`
+      },
+      china_proyecto_ley_ia_descontrolada: {
+        cat:'Internacional · Mundo', fecha:'1 ene 2027', fuente:'Ámbito Financiero',
+        fuenteUrl:'https://www.ambito.com/mundo/china-propuso-un-proyecto-frenar-los-modelos-ia-descontrolados-y-analistas-lo-ven-como-un-guino-un-pacto-eeuu-n6361717',
+        foto:'https://media.ambito.com/p/246e86c5adb3324f774709b243c4797f/adjuntos/239/imagenes/040/237/0040237265/bandera-china.jpg',
+        titulo:`China propuso un proyecto para frenar los modelos de IA descontrolados`,
+        bajada:`El texto tiene 81 artículos y se aprobaría en 2027; analistas lo ven como un guiño a un pacto con EEUU.`,
+        cuerpo:`<p>China presentó un proyecto de ley de <strong>81 artículos</strong> que prioriza “el bienestar humano” y busca prevenir riesgos extremos de la inteligencia artificial: que escape al control humano, la manipulación de personas, las armas biológicas y nucleares y los ciberataques autónomos.</p><p>Los controles combinan supervisión estatal (inspecciones, pruebas técnicas e informes) y autoevaluación de las empresas, con multas por incumplimiento; ante incidentes graves, los funcionarios pueden interrumpir sistemas. No exige pruebas previas al despliegue ni evaluación por expertos independientes. Se estima que la ley se apruebe en 2027. Según Ámbito, analistas lo leen como un guiño a un eventual pacto con Estados Unidos.</p><p><em>Fuente: Ámbito (1 de enero de 2027).</em></p>`
+      },
+      ue_prohibe_gnl_ruso: {
+        cat:'Internacional · Mundo', fecha:'1 ene 2027', fuente:'Ámbito Financiero',
+        fuenteUrl:'https://www.ambito.com/mundo/la-union-europea-prohibio-las-importaciones-gas-natural-licuado-ruso-que-impacto-tendra-el-mercado-energetico-n6361729',
+        foto:'https://media.ambito.com/p/6375e635016cbe0e7b66832a5a5a0277/adjuntos/239/imagenes/042/676/0042676946/vladimir-putin-reutersjpg.jpg',
+        titulo:`La Unión Europea prohibió las importaciones de gas natural licuado ruso`,
+        bajada:`Desde este viernes rige la prohibición; los contratos por gasoducto se eliminan de forma gradual hasta el 30 de septiembre de 2027.`,
+        cuerpo:`<p>Desde el 1 de enero la Unión Europea prohibió importar gas natural licuado (GNL) ruso. Según ACER, Rusia representó cerca del <strong>14%</strong> de las importaciones de GNL de la UE en 2025, y Estados Unidos el <strong>58%</strong>. Un analista de S&P citado por Euronews calculó que Rusia podría perder entre USD 9.000 y 10.000 millones por año si solo coloca la mitad de los cargamentos del proyecto Yamal.</p><p>Los contratos de largo plazo por gasoducto se eliminan gradualmente hasta el 30 de septiembre de 2027, sobre todo en Hungría y Eslovaquia. Bruselas pidió a los Estados miembros evaluaciones de abastecimiento antes del 15 de enero. La Comisión no cree que reemplazar el gas ruso baje necesariamente las tarifas de los hogares.</p><p><em>Fuente: Ámbito (1 de enero de 2027).</em></p>`
+      },
+      giuliani_huelga_hambre_venezuela: {
+        cat:'Internacional · Mundo', fecha:'31 dic 2026', fuente:'Infobae',
+        fuenteUrl:'https://www.infobae.com/politica/2026/12/31/dramatico-pedido-de-la-esposa-de-german-giuliani-preso-en-venezuela-no-podemos-esperar-una-tragedia/',
+        foto:'',
+        titulo:`La esposa de Germán Giuliani, preso en Venezuela: “No podemos esperar una tragedia”`,
+        bajada:`El abogado argentino lleva más de diez días en huelga de hambre en la cárcel de Yare II; su familia no tiene contacto desde el 20 de diciembre.`,
+        cuerpo:`<p><strong>Virginia Rivero</strong>, esposa del abogado argentino <strong>Germán Giuliani</strong>, pidió en un video la intervención urgente de las autoridades y de organismos internacionales: “No podemos esperar a que suceda una tragedia para que alguien pueda accionar”. Giuliani está detenido en Venezuela desde mayo de 2025 y, según la nota, fue condenado a 30 años. Lleva más de diez días en huelga de hambre en Yare II y la familia no tiene contacto desde el 20 de diciembre.</p><p>Rivero denunció que el director del penal no deja entrar médicos. La CIDH otorgó medidas cautelares el 27 de abril de 2026. Su hermana Lorena presentó un hábeas corpus ante el juez federal Daniel Rafecas y pidió habilitar la feria de enero.</p><p><em>Fuente: Infobae (31 de diciembre de 2026).</em></p>`
       },
   };
   // AUTO:ARTS:END
@@ -958,7 +1092,7 @@ footer { border-top: 2px solid var(--ink); padding: 2.5rem 2rem 1.5rem; }
   })();
 
   // Cards de banda de sección + items de "Últimas" → abrir articulo
-  document.querySelectorAll('.bandcard, .ult').forEach(card => {
+  document.querySelectorAll('.bandcard, .ult, .intlfoot-item').forEach(card => {
     card.addEventListener('click', function(e) {
       if (e.target.closest('a')) return;
       const h = this.querySelector('h3, h4');
